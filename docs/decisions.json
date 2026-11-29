@@ -1,0 +1,728 @@
+{
+ "demands": {
+  "D1": {
+   "status": "OPEN",
+   "code": null,
+   "detail": null,
+   "approver": null
+  },
+  "D2": {
+   "status": "OPEN",
+   "code": null,
+   "detail": null,
+   "approver": null
+  },
+  "D3": {
+   "status": "OPEN",
+   "code": null,
+   "detail": null,
+   "approver": null
+  },
+  "D4": {
+   "status": "HOLD",
+   "code": "DUPLICATE_DEMAND",
+   "detail": "same client, project, role and start as D2",
+   "approver": "Demand owner"
+  },
+  "D5": {
+   "status": "HOLD",
+   "code": "STALE_DEMAND",
+   "detail": "last confirmed 20 days ago (> 14)",
+   "approver": "Demand owner (reconfirm with client)"
+  }
+ },
+ "pairs": [
+  {
+   "demand": "D1",
+   "person": "E01",
+   "outcome": "MATCH",
+   "primary": "ALL_RULES_PASS",
+   "reasons": [],
+   "score": 115,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E02",
+   "outcome": "HOLD",
+   "primary": "STRETCH_SKILL",
+   "reasons": [
+    [
+     "STRETCH_SKILL",
+     "Spring 2, needs 3"
+    ]
+   ],
+   "score": null,
+   "approver": "Practice lead"
+  },
+  {
+   "demand": "D1",
+   "person": "E03",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Java 0 < 4"
+    ],
+    [
+     "SKILL_MISSING",
+     "Spring 0 < 3"
+    ],
+    [
+     "NO_CAPACITY",
+     "50% free of 100% asked"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E04",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Java 0 < 4"
+    ],
+    [
+     "SKILL_MISSING",
+     "Spring 0 < 3"
+    ],
+    [
+     "NOT_AVAILABLE",
+     "free 39 days after start (> 7)"
+    ],
+    [
+     "CLIENT_RULE",
+     "client requires background check"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E05",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Java 0 < 4"
+    ],
+    [
+     "SKILL_MISSING",
+     "Spring 0 < 3"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E06",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Java 0 < 4"
+    ],
+    [
+     "SKILL_MISSING",
+     "Spring 0 < 3"
+    ],
+    [
+     "STALE_PROFILE",
+     "skills last updated 400 days ago"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E07",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Java 0 < 4"
+    ],
+    [
+     "SKILL_MISSING",
+     "Spring 0 < 3"
+    ],
+    [
+     "SOFT_BOOKED",
+     "soft-booked on Opp-77 (proposal stage)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E08",
+   "outcome": "REJECT",
+   "primary": "CLIENT_RULE",
+   "reasons": [
+    [
+     "CLIENT_RULE",
+     "client requires background check"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E09",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Java 0 < 4"
+    ],
+    [
+     "SKILL_MISSING",
+     "Spring 0 < 3"
+    ],
+    [
+     "NO_CAPACITY",
+     "30% free of 100% asked"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E10",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Java 0 < 4"
+    ],
+    [
+     "SKILL_MISSING",
+     "Spring 0 < 3"
+    ],
+    [
+     "NO_CAPACITY",
+     "fully hard-booked"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E11",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Java 0 < 4"
+    ],
+    [
+     "SKILL_MISSING",
+     "Spring 0 < 3"
+    ],
+    [
+     "TIMEZONE",
+     "1 h overlap (< 4)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D1",
+   "person": "E12",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Java 0 < 4"
+    ],
+    [
+     "SKILL_MISSING",
+     "Spring 0 < 3"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E01",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Python 0 < 3"
+    ],
+    [
+     "SKILL_MISSING",
+     "SQL 0 < 4"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E02",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Python 0 < 3"
+    ],
+    [
+     "SKILL_MISSING",
+     "SQL 0 < 4"
+    ],
+    [
+     "LOCATION",
+     "onsite Pune, based in Mumbai"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E03",
+   "outcome": "MATCH",
+   "primary": "ALL_RULES_PASS",
+   "reasons": [],
+   "score": 110,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E04",
+   "outcome": "REJECT",
+   "primary": "NOT_AVAILABLE",
+   "reasons": [
+    [
+     "NOT_AVAILABLE",
+     "free 32 days after start (> 7)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E05",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Python 0 < 3"
+    ],
+    [
+     "SKILL_MISSING",
+     "SQL 0 < 4"
+    ],
+    [
+     "LOCATION",
+     "onsite Pune, based in Bengaluru"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 4)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E06",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Python 0 < 3"
+    ],
+    [
+     "SKILL_MISSING",
+     "SQL 0 < 4"
+    ],
+    [
+     "LOCATION",
+     "onsite Pune, based in Bengaluru"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 4)"
+    ],
+    [
+     "STALE_PROFILE",
+     "skills last updated 400 days ago"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E07",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Python 0 < 3"
+    ],
+    [
+     "SKILL_MISSING",
+     "SQL 0 < 4"
+    ],
+    [
+     "LOCATION",
+     "onsite Pune, based in Hyderabad"
+    ],
+    [
+     "TIMEZONE",
+     "1 h overlap (< 4)"
+    ],
+    [
+     "SOFT_BOOKED",
+     "soft-booked on Opp-77 (proposal stage)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E08",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Python 0 < 3"
+    ],
+    [
+     "SKILL_MISSING",
+     "SQL 0 < 4"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E09",
+   "outcome": "HOLD",
+   "primary": "SPLIT_ALLOCATION",
+   "reasons": [
+    [
+     "SPLIT_ALLOCATION",
+     "30% free of 50% asked"
+    ]
+   ],
+   "score": null,
+   "approver": "Resource manager + delivery lead"
+  },
+  {
+   "demand": "D2",
+   "person": "E10",
+   "outcome": "REJECT",
+   "primary": "NO_CAPACITY",
+   "reasons": [
+    [
+     "NO_CAPACITY",
+     "fully hard-booked"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E11",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "Python 0 < 3"
+    ],
+    [
+     "SKILL_MISSING",
+     "SQL 0 < 4"
+    ],
+    [
+     "LOCATION",
+     "onsite Pune, based in Singapore"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D2",
+   "person": "E12",
+   "outcome": "REJECT",
+   "primary": "LOCATION",
+   "reasons": [
+    [
+     "LOCATION",
+     "onsite Pune, based in Mumbai"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D3",
+   "person": "E01",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "React 0 < 3"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 3)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D3",
+   "person": "E02",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "React 0 < 3"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 3)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D3",
+   "person": "E03",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "React 0 < 3"
+    ],
+    [
+     "NO_CAPACITY",
+     "50% free of 100% asked"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 3)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D3",
+   "person": "E04",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "React 0 < 3"
+    ],
+    [
+     "NOT_AVAILABLE",
+     "free 36 days after start (> 7)"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 3)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D3",
+   "person": "E05",
+   "outcome": "HOLD",
+   "primary": "CONFLICT_OF_INTEREST",
+   "reasons": [
+    [
+     "CONFLICT_OF_INTEREST",
+     "left Competitor X 6 months ago"
+    ]
+   ],
+   "score": null,
+   "approver": "Account lead + client"
+  },
+  {
+   "demand": "D3",
+   "person": "E06",
+   "outcome": "HOLD",
+   "primary": "STALE_PROFILE",
+   "reasons": [
+    [
+     "STALE_PROFILE",
+     "skills last updated 400 days ago"
+    ]
+   ],
+   "score": null,
+   "approver": "Employee + manager (refresh skills)"
+  },
+  {
+   "demand": "D3",
+   "person": "E07",
+   "outcome": "HOLD",
+   "primary": "SOFT_BOOKED",
+   "reasons": [
+    [
+     "SOFT_BOOKED",
+     "soft-booked on Opp-77 (proposal stage)"
+    ]
+   ],
+   "score": null,
+   "approver": "Resource manager"
+  },
+  {
+   "demand": "D3",
+   "person": "E08",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "React 0 < 3"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 3)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D3",
+   "person": "E09",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "React 0 < 3"
+    ],
+    [
+     "NO_CAPACITY",
+     "30% free of 100% asked"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 3)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D3",
+   "person": "E10",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "React 0 < 3"
+    ],
+    [
+     "NO_CAPACITY",
+     "fully hard-booked"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 3)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D3",
+   "person": "E11",
+   "outcome": "REJECT",
+   "primary": "TIMEZONE",
+   "reasons": [
+    [
+     "TIMEZONE",
+     "0 h overlap (< 3)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  },
+  {
+   "demand": "D3",
+   "person": "E12",
+   "outcome": "REJECT",
+   "primary": "SKILL_MISSING",
+   "reasons": [
+    [
+     "SKILL_MISSING",
+     "React 0 < 3"
+    ],
+    [
+     "TIMEZONE",
+     "0 h overlap (< 3)"
+    ]
+   ],
+   "score": null,
+   "approver": null
+  }
+ ],
+ "proposals": [
+  {
+   "demand": "D1",
+   "person": "E01",
+   "score": 115,
+   "share": 1.0
+  },
+  {
+   "demand": "D2",
+   "person": "E03",
+   "score": 110,
+   "share": 0.5
+  }
+ ]
+}

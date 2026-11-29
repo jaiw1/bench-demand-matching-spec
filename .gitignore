@@ -1,0 +1,5 @@
+*.png
+vp*.html
+live.html
+src/
+__pycache__/

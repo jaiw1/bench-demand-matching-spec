@@ -1,0 +1,28 @@
+{
+  "_note": "Written by hand from the proposed rules, before checking the engine output. Each case names the acceptance criterion it tests.",
+  "demands": {
+    "D4": {"status": "HOLD", "code": "DUPLICATE_DEMAND", "ac": "AC-2"},
+    "D5": {"status": "HOLD", "code": "STALE_DEMAND", "ac": "AC-3"},
+    "D1": {"status": "OPEN"}, "D2": {"status": "OPEN"}, "D3": {"status": "OPEN"}
+  },
+  "pairs": [
+    {"demand": "D1", "person": "E01", "outcome": "MATCH", "primary": "ALL_RULES_PASS", "ac": "AC-1"},
+    {"demand": "D1", "person": "E02", "outcome": "HOLD", "primary": "STRETCH_SKILL", "ac": "AC-5"},
+    {"demand": "D1", "person": "E08", "outcome": "REJECT", "primary": "CLIENT_RULE", "ac": "AC-9"},
+    {"demand": "D2", "person": "E03", "outcome": "MATCH", "primary": "ALL_RULES_PASS", "ac": "AC-7"},
+    {"demand": "D2", "person": "E04", "outcome": "REJECT", "primary": "NOT_AVAILABLE", "ac": "AC-6"},
+    {"demand": "D2", "person": "E09", "outcome": "HOLD", "primary": "SPLIT_ALLOCATION", "ac": "AC-7"},
+    {"demand": "D2", "person": "E10", "outcome": "REJECT", "primary": "NO_CAPACITY", "ac": "AC-7"},
+    {"demand": "D2", "person": "E12", "outcome": "REJECT", "primary": "LOCATION", "ac": "AC-8"},
+    {"demand": "D3", "person": "E05", "outcome": "HOLD", "primary": "CONFLICT_OF_INTEREST", "ac": "AC-10"},
+    {"demand": "D3", "person": "E06", "outcome": "HOLD", "primary": "STALE_PROFILE", "ac": "AC-4"},
+    {"demand": "D3", "person": "E07", "outcome": "HOLD", "primary": "SOFT_BOOKED", "ac": "AC-11"},
+    {"demand": "D3", "person": "E11", "outcome": "REJECT", "primary": "TIMEZONE", "ac": "AC-8"},
+    {"demand": "D1", "person": "E03", "outcome": "REJECT", "primary": "SKILL_MISSING", "ac": "AC-5"}
+  ],
+  "proposals": [
+    {"demand": "D1", "person": "E01", "share": 1.0},
+    {"demand": "D2", "person": "E03", "share": 0.5}
+  ],
+  "counts": {"MATCH": 2, "HOLD": 5, "REJECT": 29, "evaluated_pairs": 36, "held_demands": 2}
+}
